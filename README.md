@@ -1,38 +1,46 @@
-# Human-Emotion-Recognition-from-Text-and-Voice-Data
+# Human Emotion Recognition From Text And Voice Data
 
+Explores emotion recognition from text and voice data.
 
+**Status:** Research code | **Stack:** Python
 
-This project is a cutting-edge system designed to recognize human emotions from both textual and voice data. Utilizing advanced technologies such as deep learning, Natural Language Processing (NLP), and audio processing, the system boasts an impressive accuracy of 87%. Its applications are vast, including enhancements in human-computer interaction, customer service, and mental health support systems.
+[What It Does](#what-it-does) · [Project Structure](#project-structure) · [How To Run](#how-to-run) · [Notes And Limits](#notes-and-limits)
 
-## Features
-- Emotion recognition from text data using BERT for contextualized embeddings.
-- Voice data processing with Mel-Frequency Cepstral Coefficients (MFCCs), CNNs, and RNNs.
-- A unified LSTM and MLP-based model to integrate text and audio features.
-- Evaluation metrics implementation: precision, F1-score, and accuracy.
+## What It Does
 
-## Installation
-Ensure Python 3.x is installed on your system. Install the required dependencies using:
+The original project description outlines a system that reads emotion from two inputs, written text and recorded voice. The design below follows that description and the folder names in the repository.
 
-* pip install -r requirements.txt
+* **Text input**: BERT embeddings carry the wording and context of a sentence into the model
+* **Voice input**: Mel Frequency Cepstral Coefficients summarize the audio signal for convolutional and recurrent layers
+* **Fusion model**: An LSTM and MLP combination joins the text and audio features before classification
+* **Evaluation**: Precision, F1 score, and accuracy measure the predictions against held out labels
 
-Project Structure
-* text_processing/: Code for processing text data with BERT.
-* voice_processing/: Code for voice data processing and feature extraction.
-* model/: LSTM and MLP model for emotion recognition.
-* evaluation/: Code for model evaluation (precision, F1-score, accuracy).
-* main.py: Main script to run the project.
+Possible uses named in the original description include human computer interaction, customer service, and mental health support tools.
 
+## Project Structure
 
-## Usage
-Execute the project with the following command:
+* **`text_processing/`**: Code for processing text data with BERT
+* **`voice_processing/`**: Code for voice data processing and feature extraction
+* **`model/`**: LSTM and MLP model code for emotion recognition
+* **`main.py`**: Main script to run the project
+* **`requirements.txt`**: Python packages the project depends on
+* **`README.md`**: This file
 
+## How To Run
+
+Install the dependencies, then run the main script.
+
+```bash
+pip install -r requirements.txt
 python main.py
+```
 
+## Notes And Limits
 
-## Contributing
-Contributions to this project are welcomed. Ensure that pull requests or changes are consistent with the existing code style and structure.
+* **Unverified run**: The setup steps above come from the original README and were not run again for this revision
+* **Accuracy claim removed**: The original README quoted an accuracy figure with no recorded run in the repository to support it, so the figure is cut here
+* **Acknowledgements**: Thanks to the creators of BERT and the Hugging Face Transformers library, as noted in the original README
 
+Built by Aravind Kumar. More systems at github.com/stack-overflow-survivor
 
-## Acknowledgments
-* Special thanks to the creators of the BERT model and Hugging Face Transformers library.
-* Gratitude to the developers of the libraries and technologies utilized in this project.
+Part of a public AI engineering portfolio covering serving, agents, retrieval, and evaluation.
